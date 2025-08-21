@@ -1,0 +1,44 @@
+# === Python Bytecode & Cache ===
+__pycache__/
+*.py[cod]
+*.so
+
+# === Environment Files ===
+.env
+*.env
+myenv30/
+*.venv/
+venv/
+env/
+
+# === Logs & Output ===
+*.log
+logs/
+output/
+obs_screen\assets\
+# === System Files ===
+.DS_Store
+Thumbs.db
+
+# === Excel Archive Files ===
+archive/
+combined/
+*.xlsx
+
+# === Model Files ===
+models/
+*.gguf
+*.safetensors
+*.bin
+*.json
+
+# === VSCode Settings ===
+.vscode/
+
+# === Secrets ===
+ai/config.json
+ai/google_tts_service_key.json
+*secret*
+*key*
+*token*
+

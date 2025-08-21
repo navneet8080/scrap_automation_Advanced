@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <title>Live Breaking News</title>
+  <link rel="stylesheet" href="/static/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Laila:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="screen">
+    <video class="background" autoplay muted loop>
+      <source src="/static/assets/124.webm" type="video/webm">
+    </video>
+
+    <img src="/static/assets/logo.png" class="logo">
+    <img src="/static/assets/live.gif" class="live">
+
+    <div class="headline-box">
+      <div id="headline"></div>
+    </div>
+
+    <audio id="audioPlayer" autoplay preload="auto" muted></audio>
+
+  </div>
+
+  <script src="/static/main.js"></script>
+</body>
+</html>
+
+

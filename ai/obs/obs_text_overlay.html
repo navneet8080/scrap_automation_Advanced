@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <title>Live News Headlines</title>
+  <style>
+    body { font-size: 24px; color: white; background: black; padding: 20px; font-family: sans-serif; }
+  </style>
+</head>
+<body id="headline">
+  Loading...
+  <audio id="audio" autoplay></audio>
+
+  <script>
+    let manifest = [];
+    let index = 0;
+
+    async function loadManifest() {
+      const res = await fetch('/manifest');
+      manifest = await res.json();
+      playNext();
+    }
+
+    async function playNext() {
+      if (index >= manifest.length) return;
+      const item = manifest[index];
+      document.getElementById("headline").innerText = item.text;
+      const audio = document.getElementById("audio");
+      audio.src = `/audio/${item.audio.split('/').pop()}`;
+      audio.onended = () => { index++; playNext(); };
+    }
+
+    loadManifest();
+  </script>
+</body>
+</html>

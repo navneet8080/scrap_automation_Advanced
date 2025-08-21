@@ -1,0 +1,75 @@
+/* Reset & base styling */
+body, html {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: black;
+  font-family: 'Laila', sans-serif;
+}
+
+.screen {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 1;
+}
+
+/* Logo: top-right corner, responsive */
+.logo {
+  position: absolute;
+  top: 2%;
+  right: 2%;
+  width: 12vw;
+  max-width: 200px;
+  z-index: 5;
+}
+
+/* LIVE gif: below logo, right-aligned */
+.live {
+  position: absolute;
+  top: 15%;
+  right: 3%;
+  width: 8vw;
+  max-width: 120px;
+  z-index: 4;
+}
+
+/* Headline box: centered horizontally near bottom */
+.headline-box {
+  position: absolute;
+  bottom: 8%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 90%;
+  text-align: center;
+  z-index: 6;
+}
+
+#headline {
+  font-size: 3.5vw;
+  line-height: 1.2;
+  color: #fce8ed;
+  font-weight: bold;
+  text-shadow: 2px 2px 4px #000;
+  animation: cycle 2s ease-in-out infinite;
+  opacity: 0;
+}
+
+@keyframes cycle {
+  0% { opacity: 0; transform: scale(0.8) translateY(20px); }
+  10% { opacity: 1; transform: scale(1.05); }
+  80% { opacity: 1; transform: scale(1); }
+  100% { opacity: 0; transform: scale(0.8) translateY(-20px); }
+}
